@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PinkTaste Food</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#1a0f17;
+color:white;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:rgba(26,15,23,0.6);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav h1{
+font-family:'Playfair Display',serif;
+color:#ff4fa3;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff4fa3;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero h2{
+font-family:'Playfair Display',serif;
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+.btn{
+padding:12px 30px;
+background:#ff4fa3;
+border:none;
+color:white;
+font-weight:500;
+cursor:pointer;
+transition:0.3s;
+border-radius:6px;
+}
+
+.btn:hover{
+background:#b83280;
+transform:scale(1.05);
+}
+
+/* MENU */
+
+.menu{
+padding:100px 10%;
+text-align:center;
+}
+
+.menu h2{
+font-family:'Playfair Display',serif;
+font-size:40px;
+margin-bottom:50px;
+color:#ff4fa3;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#2a1623;
+border-radius:10px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card-body{
+padding:20px;
+}
+
+.card-body h3{
+font-family:'Playfair Display',serif;
+margin-bottom:10px;
+}
+
+.price{
+color:#ffc1da;
+margin-top:10px;
+}
+
+/* GALLERY */
+
+.gallery{
+padding:100px 10%;
+text-align:center;
+}
+
+.gallery h2{
+font-family:'Playfair Display',serif;
+margin-bottom:50px;
+color:#ff4fa3;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.gallery-grid img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:8px;
+transition:0.3s;
+}
+
+.gallery-grid img:hover{
+transform:scale(1.05);
+}
+
+/* SOCIAL MEDIA */
+
+.social{
+padding:100px 10%;
+text-align:center;
+background:#2a1623;
+}
+
+.social h2{
+font-family:'Playfair Display',serif;
+margin-bottom:40px;
+color:#ff4fa3;
+}
+
+.social-icons{
+display:flex;
+justify-content:center;
+gap:30px;
+font-size:30px;
+}
+
+.social-icons a{
+color:white;
+transition:0.3s;
+}
+
+.social-icons a:hover{
+color:#ff4fa3;
+transform:scale(1.2);
+}
+
+/* FOOTER */
+
+footer{
+padding:30px;
+text-align:center;
+background:black;
+color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>Sweavory.Bites</h1>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#social">Social</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div>
+<h2>Sweet & Savory Bites</h2>
+<p>Premium dessert and food experience</p>
+<a href="https://wa.me/6281234567890">
+<button class="btn">Order via WhatsApp</button>
+</a>
+</div>
+</section>
+
+<section class="menu" id="menu">
+<h2>Our Menu</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+<div class="card-body">
+<h3>Mochi</h3>
+<p>Creamy pasta with special sauce.</p>
+<div class="price">$18</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1">
+<div class="card-body">
+<h3>Cireng Creamy</h3>
+<p>Juicy grilled steak with herbs.</p>
+<div class="price">$32</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+<div class="card-body">
+<h3>Salmon Dish</h3>
+<p>Fresh salmon with lemon sauce.</p>
+<div class="price">$25</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="gallery" id="gallery">
+<h2>Gallery</h2>
+
+<div class="gallery-grid">
+<img src="https://images.unsplash.com/photo-1551218808-94e220e084d2">
+<img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+</div>
+
+</section>
+
+<section class="social" id="social">
+<h2>Follow Us</h2>
+
+<div class="social-icons">
+
+<a href="https://www.instagram.com/swevory.bites/"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-tiktok"></i></a>
+
+<a href="#"><i class="fab fa-whatsapp"></i></a>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Muftss</p>
+</footer>
+
+<script>
+
+window.addEventListener("scroll", function(){
+let nav = document.querySelector("nav")
+nav.style.background = window.scrollY > 50 ? "#1a0f17" : "rgba(26,15,23,0.6)"
+})
+
+</script>
+
+</body>
+</html>
